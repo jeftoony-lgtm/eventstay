@@ -427,3 +427,7 @@ button{font-family:inherit;cursor:pointer}
   .wheel__item{width:90px;margin:-34px 0 0 -45px;font-size:10px;transform:rotate(var(--a)) translate(128px) rotate(calc(var(--a) * -1))}
   .wheel__item span{width:36px;height:36px;font-size:16px}
 }
+
+/* Sold-out button */
+.btn--soldout{background:#2a1740;color:#e6d4ff;border:1px solid #7b2ff7;cursor:pointer}
+.btn--soldout:hover{background:#3a1f5c}

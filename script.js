@@ -5,7 +5,7 @@
 // ----- Event data (fictional, for the project) -----
 const EVENTS = [
   { id: 7, name: 'BTS: Encore ARIRANG Tour 2027', type: 'concert', date: '2027-04-17', venue: 'Seoul · Stadium TBC',
-    img: 'assets/encore-concert.jpg', slots: [17, 14, 19, 11] },
+    img: 'assets/encore-concert.jpg', slots: [20, 20, 20, 20] },
   { id: 1, name: 'K-Pop Night Live', type: 'concert', date: '2026-12-12', venue: 'Seoul Arena · 25 min by subway',
     img: 'https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=800&q=80', slots: [12, 20, 20, 16] },
   { id: 2, name: 'Hongdae Indie Winter Fest', type: 'festival', date: '2026-12-19', venue: 'Hongdae streets · 5 min walk',
@@ -23,6 +23,7 @@ const TYPE_LABEL = { concert: 'Concert', festival: 'Festival', fanmeeting: 'Fan 
 const MONTHS = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
 const PKG_PCT = 0.12; // package price increase (within the 10–15% range)
 
+const isSoldOut = ev => ev.slots.every(taken => taken >= SLOT_CAP);
 const won = n => '₩' + Math.round(n).toLocaleString('en-US');
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
@@ -67,7 +68,7 @@ document.body.insertAdjacentHTML('beforeend', `
       <div class="form-grid">
         <label>Name<input type="text" id="bName" required placeholder="Your name" /></label>
         <label>Email<input type="email" id="bEmail" required placeholder="you@email.com" /></label>
-        <label>Event<select id="bEvent">${EVENTS.map(e => `<option value="${e.id}">${e.name} — ${fmtDate(e.date)}</option>`).join('')}</select></label>
+        <label>Event<select id="bEvent">${EVENTS.map(e => `<option value="${e.id}" ${isSoldOut(e) ? 'disabled' : ''}>${e.name} — ${isSoldOut(e) ? 'SOLD OUT' : fmtDate(e.date)}</option>`).join('')}</select></label>
         <label>Room
           <select id="bRoom">
             <option data-price="180000">Standard Double</option>
@@ -138,7 +139,19 @@ function closeBooking() { modal.classList.remove('is-open'); modal.setAttribute(
 
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-open-booking]');
-  if (t) { e.preventDefault(); openBooking({ event: t.dataset.event, room: t.dataset.room }); }
+  const wl = e.target.closest('[data-waitlist]');
+  if (wl) {
+    e.preventDefault();
+    const ev = EVENTS.find(x => x.id == wl.dataset.waitlist);
+    toast(`"${ev.name}" is fully booked 💜 You're on the waitlist, we'll email you if a room opens up.`);
+    return;
+  }
+  if (t) {
+    e.preventDefault();
+    const ev = EVENTS.find(x => x.id == t.dataset.event);
+    if (ev && isSoldOut(ev)) { toast(`"${ev.name}" is fully booked 💜 You're on the waitlist, we'll email you if a room opens up.`); return; }
+    openBooking({ event: t.dataset.event, room: t.dataset.room });
+  }
   if (e.target.closest('[data-close]')) closeBooking();
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBooking(); });
@@ -218,8 +231,10 @@ if ($('#simulateBtn')) $('#simulateBtn').addEventListener('click', () => {
   const n = p.stamps.length;
   const tier = tierOf(n);
   const stamped = p.stamps.map(s => s.event);
-  const pool = EVENTS.filter(e => !stamped.includes(e.name));
-  const ev = (pool.length ? pool : EVENTS)[announceIdx++ % (pool.length || EVENTS.length)];
+  const open = EVENTS.filter(e => !isSoldOut(e));
+  const pool = open.filter(e => !stamped.includes(e.name));
+  const list = pool.length ? pool : open;
+  const ev = list[announceIdx++ % list.length];
   const name = p.name || 'there';
   const benefit = n === 0
     ? `Book this event with EventStay and get your <b>first Passport stamp</b> plus a welcome drink at the Rooftop Bar.`
@@ -316,7 +331,9 @@ function renderEvents(filter = 'all') {
         <h3>${ev.name}</h3>
         <p>📍 ${ev.venue}</p>
         <div class="slots">${slotsHtml}</div>
-        <button class="btn btn--dark" data-open-booking data-event="${ev.id}">Book EventStay</button>
+        ${isSoldOut(ev)
+          ? `<button class="btn btn--soldout" data-waitlist="${ev.id}">Sold out · Join waitlist</button>`
+          : `<button class="btn btn--dark" data-open-booking data-event="${ev.id}">Book EventStay</button>`}
       </div>`;
     grid.appendChild(el);
   });
