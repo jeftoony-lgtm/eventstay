@@ -4,7 +4,7 @@
 
 // ----- Event data (fictional, for the project) -----
 const EVENTS = [
-  { id: 7, name: 'BTS Concert: Encore ARIRANG Tour 2027', type: 'concert', featured: true, date: '2027-04-17', venue: 'Seoul · Stadium TBC',
+  { id: 7, name: 'BTS: Encore ARIRANG Tour 2027', type: 'concert', featured: true, date: '2027-04-17', venue: 'Seoul · Stadium TBC',
     img: 'assets/encore-concert.jpg', slots: [17, 14, 19, 11] },
   { id: 1, name: 'K-Pop Night Live', type: 'concert', date: '2026-12-12', venue: 'Seoul Arena · 25 min by subway',
     img: 'https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=800&q=80', slots: [12, 20, 20, 16] },
