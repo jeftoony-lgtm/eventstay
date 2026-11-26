@@ -465,3 +465,14 @@ button{font-family:inherit;cursor:pointer}
   .featured-event__perks{grid-template-columns:1fr}
   .featured-event__slots{grid-template-columns:repeat(2,1fr)}
 }
+
+/* ===== Featured title polish ===== */
+.featured-event__eyebrow{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.3em}
+.live-dot{width:9px;height:9px;border-radius:50%;background:#ff4fa3;box-shadow:0 0 0 0 rgba(255,79,163,.7);animation:liveDot 1.6s infinite}
+@keyframes liveDot{0%{box-shadow:0 0 0 0 rgba(255,79,163,.7)}70%{box-shadow:0 0 0 10px rgba(255,79,163,0)}100%{box-shadow:0 0 0 0 rgba(255,79,163,0)}}
+.featured-event h3{margin:6px 0 10px}
+.featured-event h3 em{display:block;font-style:italic;font-weight:400;font-size:clamp(48px,6vw,84px);line-height:.95;color:#fff;text-shadow:0 0 30px rgba(177,75,255,.55)}
+.featured-event h3 span{display:block;font-family:var(--sans);font-weight:700;font-size:clamp(18px,2.2vw,28px);letter-spacing:.22em;text-transform:uppercase;margin-top:10px;background:linear-gradient(90deg,#f3e6ff,#b14bff,#7b2ff7,#d9b8ff,#f3e6ff);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.featured-event__divider{display:flex;align-items:center;gap:12px;margin:4px 0 16px;font-size:14px;max-width:320px}
+.featured-event__divider i{flex:1;height:1px;background:linear-gradient(90deg,transparent,#a259ff,transparent)}
