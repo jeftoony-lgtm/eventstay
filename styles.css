@@ -476,3 +476,23 @@ button{font-family:inherit;cursor:pointer}
 @keyframes shine{to{background-position:200% center}}
 .featured-event__divider{display:flex;align-items:center;gap:12px;margin:4px 0 16px;font-size:14px;max-width:320px}
 .featured-event__divider i{flex:1;height:1px;background:linear-gradient(90deg,transparent,#a259ff,transparent)}
+
+/* ===== Featured event: wide banner layout ===== */
+.featured-event{grid-template-columns:1fr}
+.featured-event__img{min-height:0;aspect-ratio:2.1/1}
+.featured-event__img img{object-position:center 30%}
+.featured-event__img::after{background:linear-gradient(180deg,rgba(13,7,22,0) 55%,#0d0716 100%)}
+.featured-event__body{display:grid;grid-template-columns:1fr 1fr;gap:10px 56px;padding:10px 56px 48px;margin-top:-70px}
+.featured-event__body > .featured-event__eyebrow,
+.featured-event__body > h3,
+.featured-event__body > .featured-event__divider,
+.featured-event__body > .featured-event__meta,
+.featured-event__body > p:not([class]){grid-column:1}
+.featured-event__perks{grid-column:2;grid-row:1 / span 5;align-self:end;margin:0}
+.featured-event__slots,.featured-event__ctas,.featured-event__disclaimer{grid-column:1 / -1}
+.featured-event__slots{margin:14px 0 6px}
+@media (max-width:960px){
+  .featured-event__img{aspect-ratio:16/10}
+  .featured-event__body{grid-template-columns:1fr;padding:10px 26px 32px;margin-top:-40px}
+  .featured-event__perks{grid-column:1;grid-row:auto;margin:14px 0}
+}
