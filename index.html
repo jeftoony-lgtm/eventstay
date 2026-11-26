@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>L7 HONGDAE by LOTTE | EventStay Passport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Barra superior ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__brand">PROYECTO ACADÉMICO · Concepto de servicio, no es el sitio oficial del hotel</span>
+      <ul class="topbar__links">
+        <li><a href="#passport">EventStay Passport</a></li>
+        <li><a href="#business">Modelo de negocio</a></li>
+        <li>
+          <select aria-label="Idioma" class="topbar__lang">
+            <option>ES</option><option>EN</option><option>한국어</option>
+          </select>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__l7">L7</span>
+        <span class="logo__text">HONGDAE<small>by LOTTE</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about">El hotel</a>
+        <a href="#eventstay" class="nav__highlight">EventStay</a>
+        <a href="#rooms">Habitaciones</a>
+        <a href="#dining">Gastronomía</a>
+        <a href="#facilities">Instalaciones</a>
+        <a href="#offers">Ofertas</a>
+        <a href="#business">Modelo de negocio</a>
+        <a href="#location">Ubicación</a>
+      </nav>
+      <button class="btn btn--dark header__book" data-open-booking>Reservar</button>
+      <button class="burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero__slides">
+      <div class="hero__slide is-active" style="background-image:url('https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=1920&q=80')"></div>
+      <div class="hero__slide" style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=80')"></div>
+      <div class="hero__slide" style="background-image:url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1920&q=80')"></div>
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="hero__eyebrow">L7 HONGDAE by LOTTE · Seúl</p>
+      <h1 class="hero__title">Vive el evento.<br/>Descansa como en casa.</h1>
+      <p class="hero__sub">Presentamos <strong>EventStay Passport</strong>: el paquete pensado para quien viaja a conciertos, festivales y fan meetings en Hongdae, y que hace de cada viaje una razón para volver.</p>
+      <div class="hero__ctas">
+        <a href="#eventstay" class="btn btn--light">Descubrir EventStay</a>
+        <button class="btn btn--outline" data-open-booking>Reservar ahora</button>
+      </div>
+    </div>
+    <div class="hero__dots" id="heroDots"></div>
+  </section>
+
+  <!-- ===== Barra de reservas ===== -->
+  <section class="booking-bar">
+    <form class="container booking-bar__form" id="searchForm">
+      <div class="field">
+        <label>Hotel</label>
+        <select><option>L7 HONGDAE by LOTTE</option></select>
+      </div>
+      <div class="field">
+        <label for="checkin">Check-in</label>
+        <input type="date" id="checkin" required />
+      </div>
+      <div class="field">
+        <label for="checkout">Check-out</label>
+        <input type="date" id="checkout" required />
+      </div>
+      <div class="field field--sm">
+        <label for="rooms">Habitaciones</label>
+        <select id="rooms"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+      <div class="field field--sm">
+        <label for="guests">Huéspedes</label>
+        <select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>6</option><option>8</option></select>
+      </div>
+      <label class="check">
+        <input type="checkbox" id="eventstayToggle" checked />
+        <span>Agregar <b>EventStay</b></span>
+      </label>
+      <button type="submit" class="btn btn--dark booking-bar__btn">Buscar</button>
+    </form>
+  </section>
+
+  <!-- ===== Sobre el hotel ===== -->
+  <section class="section about" id="about">
+    <div class="container about__grid">
+      <div>
+        <p class="eyebrow">Sobre el hotel</p>
+        <h2 class="title">Un hotel lifestyle en el corazón de Hongdae</h2>
+        <p>L7 HONGDAE by LOTTE está conectado directamente con la estación de la Universidad Hongik, en el barrio más vibrante de Seúl: música en vivo, arte callejero, moda independiente y vida nocturna. Es la base ideal para quien viene a vivir la cultura coreana de primera mano.</p>
+        <p>Con habitaciones de diseño, piscina en la azotea y espacios para compartir, el hotel se adapta al ritmo de cada viajero, y ahora también al de quien viaja por un evento.</p>
+        <ul class="about__stats">
+          <li><b>1 min</b><span>Estación Hongik Univ.</span></li>
+          <li><b>24 h</b><span>Recepción y custodia</span></li>
+          <li><b>Rooftop</b><span>Piscina y bar</span></li>
+        </ul>
+      </div>
+      <div class="about__img">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000&q=80" alt="Piscina del hotel" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EventStay ===== -->
+  <section class="section eventstay" id="eventstay">
+    <div class="container">
+      <div class="section-head section-head--light">
+        <p class="eyebrow">Nuevo paquete</p>
+        <h2 class="title">EventStay Passport</h2>
+        <p class="lead">Un servicio diseñado alrededor del horario del evento, no del horario del hotel. Llegas, disfrutas el show y regresas a un hotel que te espera.</p>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <div class="feature__icon">🕒</div>
+          <h3>Horarios flexibles</h3>
+          <p>Early check-in y late check-out según la hora del evento, con disponibilidad limitada por franja horaria.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">🥐</div>
+          <h3>Desayuno para llevar</h3>
+          <p>Un desayuno empacado y listo para quien sale temprano a la fila o regresa tarde del concierto.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">🧳</div>
+          <h3>Equipaje nocturno</h3>
+          <p>Custodia de equipaje extendida antes y después del evento, también por la noche.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">🗺️</div>
+          <h3>Guía del evento</h3>
+          <p>Guía impresa y tarjeta coleccionable con rutas al recinto, transporte y lugares de Hongdae.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">🧹</div>
+          <h3>Limpieza adaptada</h3>
+          <p>Horarios de limpieza ajustados para que descanses después del evento sin interrupciones.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__icon">🎟️</div>
+          <h3>Sello Passport</h3>
+          <p>Cada estadía suma un sello a tu EventStay Passport y desbloquea recompensas para tu próximo viaje.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Próximos eventos ===== -->
+  <section class="section events" id="events">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Calendario</p>
+        <h2 class="title">Próximos eventos con paquete EventStay</h2>
+        <p class="lead">La disponibilidad es limitada por franja horaria para cuidar la calidad del servicio y la carga del personal.</p>
+      </div>
+      <div class="events__filters" id="eventFilters">
+        <button class="chip is-active" data-filter="all">Todos</button>
+        <button class="chip" data-filter="concierto">Conciertos</button>
+        <button class="chip" data-filter="festival">Festivales</button>
+        <button class="chip" data-filter="fanmeeting">Fan meetings</button>
+      </div>
+      <div class="events__grid" id="eventsGrid"><!-- generado por JS --></div>
+    </div>
+  </section>
+
+  <!-- ===== Passport / Fidelización ===== -->
+  <section class="section passport" id="passport">
+    <div class="container passport__grid">
+      <div>
+        <p class="eyebrow">Programa de fidelización</p>
+        <h2 class="title">Cada viaje es una razón para el siguiente</h2>
+        <p>Con el <b>ciclo de fidelización</b>, cada vez que anunciamos un nuevo evento le recordamos al huésped los beneficios de su EventStay Passport. Así cada viaje se convierte en un incentivo para reservar el siguiente.</p>
+
+        <ol class="cycle">
+          <li><span>1</span>Anuncio de nuevo evento</li>
+          <li><span>2</span>Recordatorio de beneficios del Passport</li>
+          <li><span>3</span>Reserva directa del paquete</li>
+          <li><span>4</span>Estadía y nuevo sello</li>
+          <li><span>5</span>Recompensa desbloqueada</li>
+        </ol>
+
+        <div class="tiers">
+          <div class="tier"><b>Fan</b><small>1 sello</small><p>Bebida de bienvenida en el Rooftop Bar</p></div>
+          <div class="tier"><b>Super Fan</b><small>3 sellos</small><p>Upgrade de habitación sujeto a disponibilidad</p></div>
+          <div class="tier tier--gold"><b>VIP Fan</b><small>5 sellos</small><p>Noche de cortesía en tu próximo EventStay</p></div>
+        </div>
+      </div>
+
+      <div class="card-passport" id="passportCard">
+        <div class="card-passport__head">
+          <span class="logo__l7 logo__l7--sm">L7</span>
+          <div>
+            <small>EventStay</small>
+            <b>PASSPORT</b>
+          </div>
+        </div>
+        <p class="card-passport__name" id="passportName">Huésped invitado</p>
+        <div class="stamps" id="stamps"></div>
+        <p class="card-passport__level">Nivel: <b id="passportLevel">—</b></p>
+        <p class="card-passport__hint" id="passportHint">Reserva un EventStay para obtener tu primer sello.</p>
+        <div class="card-passport__actions">
+          <button class="btn btn--light btn--sm" data-open-booking>Ganar un sello</button>
+          <button class="btn btn--ghost btn--sm" id="resetPassport">Reiniciar demo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Habitaciones ===== -->
+  <section class="section rooms" id="rooms">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Habitaciones</p>
+        <h2 class="title">Rooms</h2>
+        <p class="lead">Espacios de diseño para descansar entre una experiencia y otra.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card__img"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80" alt="Standard" loading="lazy" /></div>
+          <div class="card__body">
+            <h3>Standard Double</h3>
+            <p>Cama doble, 22 m², vista a la ciudad. Ideal para viajeros solos o en pareja.</p>
+            <div class="card__foot"><span>Desde <b>₩180.000</b></span><button class="link" data-open-booking data-room="Standard Double">Reservar →</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80" alt="Superior Twin" loading="lazy" /></div>
+          <div class="card__body">
+            <h3>Superior Twin</h3>
+            <p>Dos camas individuales, 26 m². Perfecta para ir al concierto con tu mejor amigo.</p>
+            <div class="card__foot"><span>Desde <b>₩210.000</b></span><button class="link" data-open-booking data-room="Superior Twin">Reservar →</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80" alt="Family" loading="lazy" /></div>
+          <div class="card__body">
+            <h3>Family / Group Room</h3>
+            <p>Hasta 4 huéspedes, 34 m². Pensada para grupos de fans y reservas de varias habitaciones.</p>
+            <div class="card__foot"><span>Desde <b>₩260.000</b></span><button class="link" data-open-booking data-room="Family / Group Room">Reservar →</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&q=80" alt="Suite" loading="lazy" /></div>
+          <div class="card__body">
+            <h3>Corner Suite</h3>
+            <p>Sala independiente y ventanales panorámicos, 45 m². La experiencia VIP completa.</p>
+            <div class="card__foot"><span>Desde <b>₩380.000</b></span><button class="link" data-open-booking data-room="Corner Suite">Reservar →</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gastronomía ===== -->
+  <section class="section dining" id="dining">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Gastronomía</p>
+        <h2 class="title">Dining</h2>
+      </div>
+      <div class="split">
+        <div class="split__img"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000&q=80" alt="Restaurante" loading="lazy" /></div>
+        <div class="split__text">
+          <h3>All Day Dining</h3>
+          <p>Buffet de desayuno, almuerzo y cena con sabores coreanos e internacionales. Los huéspedes de EventStay pueden cambiar el desayuno en restaurante por un <b>desayuno para llevar</b> en envase sostenible.</p>
+          <h3>Rooftop Bar</h3>
+          <p>Cócteles de autor con vista a Seúl. Después del evento, el bar es el punto de encuentro para fans, con una bebida de bienvenida incluida para los miembros del Passport.</p>
+          <a href="#offers" class="btn btn--dark">Ver promociones</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Instalaciones ===== -->
+  <section class="section facilities" id="facilities">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Instalaciones</p>
+        <h2 class="title">Facilities</h2>
+      </div>
+      <div class="gallery">
+        <figure><img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=900&q=80" alt="Rooftop pool" loading="lazy" /><figcaption>Rooftop Pool</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=900&q=80" alt="Bar" loading="lazy" /><figcaption>Rooftop Bar</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&q=80" alt="Fitness" loading="lazy" /><figcaption>Fitness &amp; Wellness</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1559599238-308793637427?w=900&q=80" alt="Lounge" loading="lazy" /><figcaption>Fan Lounge &amp; Equipaje 24 h</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Ofertas ===== -->
+  <section class="section offers" id="offers">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Ofertas especiales</p>
+        <h2 class="title">Offers</h2>
+      </div>
+      <div class="offers__grid">
+        <article class="offer offer--feature">
+          <span class="badge">Nuevo</span>
+          <h3>EventStay Passport Package</h3>
+          <p>Horarios flexibles, desayuno para llevar, custodia nocturna de equipaje, guía y tarjeta del evento, y sello en tu Passport.</p>
+          <button class="btn btn--light" data-open-booking>Reservar paquete</button>
+        </article>
+        <article class="offer">
+          <span class="badge badge--dark">Grupos</span>
+          <h3>Fan Group Stay</h3>
+          <p>Reserva de 3 o más habitaciones para el mismo evento con check-in conjunto y un descuento grupal.</p>
+          <button class="link" data-open-booking>Ver detalles →</button>
+        </article>
+        <article class="offer">
+          <span class="badge badge--dark">Directo</span>
+          <h3>Mejor precio en la web oficial</h3>
+          <p>Reservando directamente acumulas sellos y obtienes beneficios que no encontrarás en las agencias en línea.</p>
+          <button class="link" data-open-booking>Reservar directo →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Modelo de negocio ===== -->
+  <section class="section business" id="business">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Propuesta de valor</p>
+        <h2 class="title">Modelo de negocio de EventStay</h2>
+      </div>
+
+      <div class="tabs" id="tabs">
+        <button class="tab is-active" data-tab="viab">Viabilidad comercial</button>
+        <button class="tab" data-tab="impl">Implementación</button>
+        <button class="tab" data-tab="sost">Sostenibilidad</button>
+        <button class="tab" data-tab="calc">Calculadora</button>
+      </div>
+
+      <div class="tab-panel is-active" id="tab-viab">
+        <div class="two-col">
+          <div class="box box--cost">
+            <h3>Costos</h3>
+            <ul>
+              <li>Actualizaciones del sistema de reservas y del CRM (gestión de relaciones con los clientes).</li>
+              <li>Desayunos para llevar y sus envases.</li>
+              <li>Materiales para las guías y tarjetas.</li>
+              <li>Ajustes en la gestión nocturna del equipaje y en los horarios del personal de limpieza.</li>
+              <li>Canje de recompensas del programa de fidelización.</li>
+              <li>Colaboraciones promocionales con creadores de contenido.</li>
+            </ul>
+          </div>
+          <div class="box box--income">
+            <h3>Ingresos</h3>
+            <ul>
+              <li>Incremento del <b>10–15 %</b> en el precio del paquete.</li>
+              <li>Ahorro en las comisiones de las agencias de viajes en línea (OTA) gracias a las reservas directas.</li>
+              <li>Reservas grupales de múltiples habitaciones.</li>
+              <li>Gastos adicionales en gastronomía, bebidas y servicios complementarios locales.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-impl">
+        <p class="lead">Se desarrolla en cuatro etapas:</p>
+        <div class="timeline">
+          <div class="step"><span>01</span><h4>Preparación del servicio</h4><p>Ajuste del sistema de reservas y CRM, diseño de guías, tarjetas y desayunos para llevar.</p></div>
+          <div class="step"><span>02</span><h4>Capacitación del personal</h4><p>Formación de recepción, limpieza y gastronomía en los nuevos horarios y protocolos.</p></div>
+          <div class="step"><span>03</span><h4>Prueba piloto</h4><p>Lanzamiento con un evento seleccionado y apoyo de creadores de contenido.</p></div>
+          <div class="step"><span>04</span><h4>Evaluación posterior</h4><p>Encuestas, métricas de ocupación y retorno para ajustar el paquete.</p></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-sost">
+        <div class="sost-grid">
+          <div class="box"><h4>📅 Demanda ligada a eventos</h4><p>La demanda está vinculada al calendario de eventos, lo que permite planificar con anticipación.</p></div>
+          <div class="box"><h4>⏱️ Límites por franja horaria</h4><p>Cupos de disponibilidad por franja horaria para evitar la sobrecarga del personal.</p></div>
+          <div class="box"><h4>🔔 Recordatorios de regreso</h4><p>Mensajes que incentivan el regreso de los huéspedes con su Passport.</p></div>
+          <div class="box"><h4>♻️ Menos residuos</h4><p>Prácticas locales orientadas a minimizar los residuos: envases reciclables y proveedores locales.</p></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-calc">
+        <div class="calc">
+          <div class="calc__inputs">
+            <label>Tarifa base por noche (₩)<input type="number" id="cBase" value="180000" step="10000" min="0" /></label>
+            <label>Noches<input type="number" id="cNights" value="2" min="1" /></label>
+            <label>Habitaciones<input type="number" id="cRooms" value="1" min="1" /></label>
+            <label>Incremento EventStay: <b id="cPctLabel">12%</b><input type="range" id="cPct" min="10" max="15" value="12" /></label>
+            <label>Comisión OTA evitada (%)<input type="number" id="cOta" value="18" min="0" max="40" /></label>
+          </div>
+          <div class="calc__out">
+            <div><small>Precio sin paquete</small><b id="oBase">—</b></div>
+            <div><small>Precio con EventStay</small><b id="oPkg">—</b></div>
+            <div><small>Ingreso extra por paquete</small><b id="oExtra">—</b></div>
+            <div><small>Ahorro por reserva directa</small><b id="oOta">—</b></div>
+            <div class="calc__total"><small>Beneficio total para el hotel</small><b id="oTotal">—</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Ubicación ===== -->
+  <section class="section location" id="location">
+    <div class="container location__grid">
+      <div>
+        <p class="eyebrow">Ubicación</p>
+        <h2 class="title">Cómo llegar</h2>
+        <p><b>Dirección:</b> 141 Yanghwa-ro, Mapo-gu, Seúl, Corea del Sur</p>
+        <p><b>Metro:</b> Estación Hongik University (Línea 2, AREX y Gyeongui-Jungang), conexión directa.</p>
+        <p><b>Aeropuerto de Incheon:</b> aprox. 50 min en AREX, sin transbordos.</p>
+        <p class="muted">Verifica la dirección y los datos de contacto en el sitio oficial antes de presentar el proyecto.</p>
+      </div>
+      <div class="map">
+        <iframe title="Mapa" loading="lazy" src="https://www.google.com/maps?q=L7+Hongdae+by+LOTTE&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#inicio" class="logo logo--light">
+          <span class="logo__l7">L7</span>
+          <span class="logo__text">HONGDAE<small>by LOTTE</small></span>
+        </a>
+        <p class="footer__small">Proyecto académico: propuesta de servicio "EventStay Passport". Sitio conceptual sin afiliación oficial con LOTTE HOTELS &amp; RESORTS. Las imágenes son ilustrativas (Unsplash).</p>
+      </div>
+      <div>
+        <h5>Hotel</h5>
+        <a href="#about">El hotel</a><a href="#rooms">Habitaciones</a><a href="#dining">Gastronomía</a><a href="#facilities">Instalaciones</a>
+      </div>
+      <div>
+        <h5>EventStay</h5>
+        <a href="#eventstay">El paquete</a><a href="#events">Eventos</a><a href="#passport">Passport</a><a href="#business">Modelo de negocio</a>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <p class="footer__small">Recibe avisos de nuevos eventos y beneficios del Passport.</p>
+        <form class="newsletter" id="newsletter">
+          <input type="email" placeholder="tu@correo.com" required />
+          <button class="btn btn--light btn--sm">Suscribirme</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer__bottom">© 2026 Proyecto EventStay · Concepto inspirado en L7 HONGDAE by LOTTE</div>
+  </footer>
+
+  <!-- ===== Modal de reserva ===== -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close aria-label="Cerrar">×</button>
+      <h3 id="modalTitle">Reserva tu EventStay</h3>
+      <form id="bookingForm">
+        <div class="form-grid">
+          <label>Nombre<input type="text" id="bName" required placeholder="Tu nombre" /></label>
+          <label>Correo<input type="email" id="bEmail" required placeholder="tu@correo.com" /></label>
+          <label>Evento
+            <select id="bEvent"></select>
+          </label>
+          <label>Habitación
+            <select id="bRoom">
+              <option data-price="180000">Standard Double</option>
+              <option data-price="210000">Superior Twin</option>
+              <option data-price="260000">Family / Group Room</option>
+              <option data-price="380000">Corner Suite</option>
+            </select>
+          </label>
+          <label>Noches<input type="number" id="bNights" value="2" min="1" max="7" /></label>
+          <label>Habitaciones<input type="number" id="bRooms" value="1" min="1" max="10" /></label>
+          <label>Franja de llegada
+            <select id="bSlot">
+              <option>08:00 – 11:00 (early check-in)</option>
+              <option>11:00 – 15:00</option>
+              <option>15:00 – 19:00</option>
+              <option>Después del evento (23:00+)</option>
+            </select>
+          </label>
+          <label class="check check--box"><input type="checkbox" id="bPkg" checked /> <span>Incluir paquete EventStay</span></label>
+        </div>
+        <div class="summary" id="summary"></div>
+        <button type="submit" class="btn btn--dark btn--block">Confirmar reserva</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
