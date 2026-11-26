@@ -4,7 +4,7 @@
 
 // ----- Event data (fictional, for the project) -----
 const EVENTS = [
-  { id: 7, name: 'BTS: Encore ARIRANG Tour 2027', type: 'concert', featured: true, date: '2027-04-17', venue: 'Seoul · Stadium TBC',
+  { id: 7, name: 'BTS: Encore ARIRANG Tour 2027', type: 'concert', date: '2027-04-17', venue: 'Seoul · Stadium TBC',
     img: 'assets/encore-concert.jpg', slots: [17, 14, 19, 11] },
   { id: 1, name: 'K-Pop Night Live', type: 'concert', date: '2026-12-12', venue: 'Seoul Arena · 25 min by subway',
     img: 'https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=800&q=80', slots: [12, 20, 20, 16] },
@@ -295,7 +295,7 @@ if ($('#searchForm')) {
 function renderEvents(filter = 'all') {
   const grid = $('#eventsGrid');
   grid.innerHTML = '';
-  EVENTS.filter(e => !e.featured && (filter === 'all' || e.type === filter)).forEach(ev => {
+  EVENTS.filter(e => filter === 'all' || e.type === filter).forEach(ev => {
     const d = new Date(ev.date + 'T12:00:00');
     const slotsHtml = ev.slots.map((taken, i) => {
       const left = SLOT_CAP - taken;
@@ -323,13 +323,6 @@ function renderEvents(filter = 'all') {
     grid.appendChild(el);
   });
   observeReveal();
-}
-if ($('#featuredSlots')) {
-  const ft = EVENTS.find(e => e.featured);
-  $('#featuredSlots').innerHTML = ft.slots.map((taken, i) => {
-    const left = SLOT_CAP - taken;
-    return `<div class="fslot ${left <= 3 ? 'is-low' : ''}"><b>${SLOT_LABELS[i]}</b><span>${left <= 0 ? 'Full' : left + ' rooms left'}</span></div>`;
-  }).join('');
 }
 if ($('#eventsGrid')) {
   $$('#eventFilters .chip').forEach(c => c.addEventListener('click', () => {
