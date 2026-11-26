@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EventStay Passport | L7 HONGDAE — Academic Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__brand">ACADEMIC PROJECT · Service concept, not the hotel's official website</span>
+      <ul class="topbar__links">
+        <li><a href="index.html">Hotel home</a></li>
+        <li><a href="index.html#business">Business model</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__l7">L7</span>
+        <span class="logo__text">HONGDAE<small>by LOTTE</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#how">How it works</a>
+        <a href="#cycle">Loyalty cycle</a>
+        <a href="#tiers">Tiers</a>
+        <a href="#my-passport" class="nav__highlight">My Passport</a>
+        <a href="#announcement">New event</a>
+        <a href="#faq">FAQ</a>
+        <a href="index.html">← Hotel</a>
+      </nav>
+      <button class="btn btn--dark header__book" data-open-booking>Book EventStay</button>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="p-hero">
+    <div class="p-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=1920&q=80')"></div>
+    <div class="container p-hero__content">
+      <p class="hero__eyebrow">L7 HONGDAE · Loyalty programme</p>
+      <h1 class="hero__title">EventStay<br/>Passport</h1>
+      <p class="hero__sub">Your travel companion for every concert, festival and fan meeting in Seoul. Collect a stamp with every EventStay, unlock rewards, and never miss the next event.</p>
+      <div class="hero__ctas">
+        <a href="#my-passport" class="btn btn--light">Open my Passport</a>
+        <button class="btn btn--outline" data-open-booking>Earn a stamp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Step by step</p>
+        <h2 class="title">How it works</h2>
+        <p class="lead">No registration fee, no complicated points. One stay = one stamp.</p>
+      </div>
+      <div class="how">
+        <div class="how__step"><span>1</span><h3>Book direct</h3><p>Book an EventStay package on the hotel's website. Direct bookings are the only ones that earn stamps.</p></div>
+        <div class="how__step"><span>2</span><h3>Enjoy the event</h3><p>Flexible check-in, breakfast to go, overnight luggage storage and your event guide &amp; collectible card.</p></div>
+        <div class="how__step"><span>3</span><h3>Get your stamp</h3><p>At check-out a stamp is added to your Passport, both digitally and on your physical card.</p></div>
+        <div class="how__step"><span>4</span><h3>Unlock rewards</h3><p>Reach new tiers and redeem rewards on your next trip. The next event announcement will remind you.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Loyalty cycle ===== -->
+  <section class="section cycle-section" id="cycle">
+    <div class="container cycle-section__grid">
+      <div>
+        <p class="eyebrow">Loyalty cycle</p>
+        <h2 class="title">Every trip becomes an incentive for the next one</h2>
+        <p>The announcement of a new event reminds guests of the benefits of their EventStay Passport. Because they already hold stamps and rewards, booking again with the hotel is the most attractive option, instead of searching on an online travel agency.</p>
+        <ul class="checklist">
+          <li>Personalised event announcements by email and app</li>
+          <li>Each message shows the guest's stamps and active rewards</li>
+          <li>One-click direct booking (no OTA commission for the hotel)</li>
+          <li>Return reminders timed with the events calendar</li>
+        </ul>
+      </div>
+      <div class="wheel" aria-label="Loyalty cycle diagram">
+        <div class="wheel__center"><b>EventStay</b><small>Passport</small></div>
+        <div class="wheel__item" style="--i:0"><span>📣</span>New event announced</div>
+        <div class="wheel__item" style="--i:1"><span>🔔</span>Passport benefits reminder</div>
+        <div class="wheel__item" style="--i:2"><span>🖱️</span>Direct booking</div>
+        <div class="wheel__item" style="--i:3"><span>🏨</span>Stay &amp; event</div>
+        <div class="wheel__item" style="--i:4"><span>🎟️</span>New stamp &amp; reward</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Tiers ===== -->
+  <section class="section" id="tiers">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Membership levels</p>
+        <h2 class="title">Tiers &amp; rewards</h2>
+      </div>
+      <div class="tier-table">
+        <div class="tier-col">
+          <div class="tier-col__head"><b>Fan</b><small>1–2 stamps</small></div>
+          <ul>
+            <li>Welcome drink at the Rooftop Bar</li>
+            <li>Early access to event announcements</li>
+            <li>Collectible event card</li>
+          </ul>
+        </div>
+        <div class="tier-col">
+          <div class="tier-col__head"><b>Super Fan</b><small>3–4 stamps</small></div>
+          <ul>
+            <li>Everything in Fan</li>
+            <li>Room upgrade, subject to availability</li>
+            <li>Priority time slot for check-in</li>
+            <li>10% off food &amp; drinks</li>
+          </ul>
+        </div>
+        <div class="tier-col tier-col--gold">
+          <div class="tier-col__head"><b>VIP Fan</b><small>5 stamps</small></div>
+          <ul>
+            <li>Everything in Super Fan</li>
+            <li>Complimentary night on your next EventStay</li>
+            <li>Exclusive fan lounge merchandise</li>
+            <li>Invitations to content-creator meetups</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== My Passport ===== -->
+  <section class="section passport" id="my-passport">
+    <div class="container passport__grid">
+      <div>
+        <p class="eyebrow">Interactive demo</p>
+        <h2 class="title">My Passport</h2>
+        <p>Try it out: book an EventStay package and watch a new stamp appear. Your progress is saved in this browser.</p>
+        <div class="progress">
+          <div class="progress__bar"><i id="progressBar"></i></div>
+          <div class="progress__labels"><span>Fan</span><span>Super Fan</span><span>VIP Fan</span></div>
+        </div>
+        <h4 class="history__title">Stamp history</h4>
+        <ul class="history" id="history"></ul>
+      </div>
+
+      <div class="card-passport" id="passportCard">
+        <div class="card-passport__head">
+          <span class="logo__l7 logo__l7--sm">L7</span>
+          <div><small>EventStay</small><b>PASSPORT</b></div>
+        </div>
+        <p class="card-passport__name" id="passportName">Guest</p>
+        <div class="stamps" id="stamps"></div>
+        <p class="card-passport__level">Tier: <b id="passportLevel">—</b></p>
+        <p class="card-passport__hint" id="passportHint"></p>
+        <div class="card-passport__actions">
+          <button class="btn btn--light btn--sm" data-open-booking>Earn a stamp</button>
+          <button class="btn btn--ghost btn--sm" id="resetPassport">Reset demo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== New event announcement demo ===== -->
+  <section class="section announce" id="announcement">
+    <div class="container announce__grid">
+      <div>
+        <p class="eyebrow">Loyalty cycle in action</p>
+        <h2 class="title">New event announcement</h2>
+        <p>This is the message a Passport holder receives when a new event is announced. It reminds them of their stamps and rewards, and invites them to book again directly with the hotel.</p>
+        <button class="btn btn--dark" id="simulateBtn">Simulate a new announcement</button>
+        <p class="muted" style="margin-top:12px">The message adapts to the guest's tier. Earn stamps above and simulate again to see the difference.</p>
+      </div>
+      <div class="phone">
+        <div class="phone__notch"></div>
+        <div class="phone__screen" id="announceBox">
+          <p class="muted" style="text-align:center;margin-top:120px">Press "Simulate a new announcement" 📣</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq" id="faq">
+    <div class="container faq__inner">
+      <div class="section-head">
+        <p class="eyebrow">Help</p>
+        <h2 class="title">Frequently asked questions</h2>
+      </div>
+      <details><summary>How do I get an EventStay Passport?</summary><p>It is created automatically with your first direct EventStay booking. You receive a digital Passport and a physical card at check-in.</p></details>
+      <details><summary>Do bookings through travel agencies (OTAs) earn stamps?</summary><p>No. Only direct bookings on the hotel website or at the front desk earn stamps. This is how we keep the package price fair and reward loyal guests.</p></details>
+      <details><summary>What if my preferred time slot is full?</summary><p>Each time slot has a limited capacity so our team can provide great service. You can choose another slot, or join the waiting list and we'll notify you if a spot opens.</p></details>
+      <details><summary>Do stamps expire?</summary><p>Stamps are valid for 24 months from the date of your stay.</p></details>
+      <details><summary>Can I share rewards with my group?</summary><p>Rewards belong to the Passport holder, but group bookings of 3+ rooms get their own group discount, and each guest who books can start their own Passport.</p></details>
+      <details><summary>What do you do to reduce waste?</summary><p>Breakfast to go uses recyclable packaging, guides are printed on recycled paper, and we work with local suppliers in Hongdae.</p></details>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="index.html" class="logo logo--light">
+          <span class="logo__l7">L7</span>
+          <span class="logo__text">HONGDAE<small>by LOTTE</small></span>
+        </a>
+        <p class="footer__small">Academic project: "EventStay Passport" service proposal. Concept website with no official affiliation with LOTTE HOTELS &amp; RESORTS. Images are illustrative (Unsplash).</p>
+      </div>
+      <div>
+        <h5>Hotel</h5>
+        <a href="index.html#about">About</a><a href="index.html#rooms">Rooms</a><a href="index.html#dining">Dining</a><a href="index.html#facilities">Facilities</a>
+      </div>
+      <div>
+        <h5>EventStay</h5>
+        <a href="index.html#eventstay">The package</a><a href="index.html#events">Events</a><a href="#my-passport">My Passport</a><a href="index.html#business">Business model</a>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <p class="footer__small">Get notified about new events and your Passport benefits.</p>
+        <form class="newsletter" id="newsletter">
+          <input type="email" placeholder="you@email.com" required />
+          <button class="btn btn--light btn--sm">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer__bottom">© 2026 EventStay Project · Concept inspired by L7 HONGDAE by LOTTE</div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
