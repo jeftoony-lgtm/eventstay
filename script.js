@@ -10,8 +10,6 @@ const EVENTS = [
     img: 'https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=800&q=80', slots: [12, 20, 20, 16] },
   { id: 2, name: 'Hongdae Indie Winter Fest', type: 'festival', date: '2026-12-19', venue: 'Hongdae streets · 5 min walk',
     img: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&q=80', slots: [20, 9, 20, 4] },
-  { id: 3, name: 'Star Day Fan Meeting', type: 'fanmeeting', date: '2027-01-09', venue: 'Olympic Hall · 40 min by subway',
-    img: 'https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=800&q=80', slots: [20, 20, 20, 20] },
   { id: 4, name: 'New Year Countdown Concert', type: 'concert', date: '2026-12-31', venue: 'Seoul Plaza · 20 min by subway',
     img: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80', slots: [20, 20, 18, 20] },
   { id: 5, name: 'Seoul Street Dance Festival', type: 'festival', date: '2027-02-14', venue: 'Hongik Univ. Park · 3 min walk',
